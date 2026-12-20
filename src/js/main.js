@@ -109,14 +109,17 @@ function renderExperience() {
   const eduEl = document.getElementById('eduBlock');
   if (eduEl) {
     eduEl.innerHTML = `
-      <div class="exp-period mono">${EDUCATION.period}</div>
-      <div>
-        <h3 class="exp-role">${EDUCATION.degree}</h3>
-        <div class="exp-org">${EDUCATION.school} · ${EDUCATION.location}</div>
+      <div class="edu-top">
+        <span class="exp-period mono">${EDUCATION.period}</span>
+        <div class="edu-cgpa">
+          <strong>${EDUCATION.cgpa}</strong>
+          <span class="mono">CGPA</span>
+        </div>
       </div>
-      <div class="edu-cgpa">
-        <strong>${EDUCATION.cgpa}</strong>
-        <span class="mono">CGPA</span>
+      <div class="edu-lines">
+        <h3 class="edu-degree">${EDUCATION.degree}</h3>
+        <div class="edu-branch">${EDUCATION.branch}</div>
+        <div class="edu-org">${EDUCATION.school} · ${EDUCATION.location}</div>
       </div>
     `;
     eduEl.classList.add('reveal');

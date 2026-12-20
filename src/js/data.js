@@ -157,7 +157,8 @@ export const EXPERIENCE = [
 
 export const EDUCATION = {
   period: 'Aug 2023 – Jul 2027 (Expected)',
-  degree: 'B.Tech in Computer Science (AI & ML)',
+  degree: 'B.Tech',
+  branch: 'CSE(AI&ML)',
   school: 'Sir C. R. Reddy College of Engineering',
   location: 'Eluru, Andhra Pradesh',
   cgpa: '7.9 / 10'
